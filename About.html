@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Portfilio</title>
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+     <!---------------------Header-------------------->
+     <header class="header" id="header">
+        <a href="#"><img src="./Images/Emblem.jpg" alt="logo"></a>
+        <div class="navmenu" id="navMenu">
+            <i class="bx bx-x" onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class="bx bx-menu" onclick="openMenu()"></i> 
+     </header>
+
+     <!----------Sub Header section----------->
+     <section class="sub-header" id="sub-header">
+        <h1> About <span  class="fabricator">Us</span></h1>
+     </section>
+     
+                            <!------------About section-------------->
+     <section class="about">
+        <div class="about-img">
+            <img src="./Images/founder.jpg" alt="">
+        </div>
+        <div class="about-text">
+           
+            <h4> <span class="fabricator">I'm an</span> Aluminium Fabricator</h4>
+            <p>At IBAY Glass and Aluminum, we are passionate about delivering high-quality aluminum and glass solutions that combine functionality, durability, and style. Serving clients across all states in Nigeria, our team is committed to excellence in every  At IBAY Glass and Aluminum, we specialize in aluminum doors, windows, railings, partitions, and professional installations. Every project we take on reflects our deep commitment to neat finishing, durability, and the use of high-quality materials.project — no matter the size.<br><br>
+                We specialize in the fabrication and installation of aluminum doors, windows, railings, partitions, and other custom aluminum works. With a strong focus on neat finishing, durability, quality materials, and customer satisfaction, we bring precision and care to every detail. <br><br>
+                Our experienced team works closely with each client to understand their needs and deliver results that not only meet expectations — but exceed them. Whether for residential or commercial projects, we are ready to transform your space with long-lasting, beautiful aluminum designs. <br><br>
+            Let us handle your next project with the professionalism and quality craftsmanship IBAY Glass and Aluminum is known for.</p>
+
+                <a href="#" class="btn">Let's Talk</a>
+        </div>
+     </section>
+
+     <section class="others" id="other">
+        <div class="sub-text-title">
+            <h2>Why <span  class="fabricator">Us ?</span></h2>
+        </div>
+        <div class="others-img">
+             <img src="./Images/about emblem.jpg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+       <div class="others-text">
+        <h3><span class="fabricator">As</span> an aluminium fabricator & an aluminium expert trainer</h3>
+        <p>
+            -We help our clients to bring their aluminium dreams into reality <br><br>
+            -We create good designs that are out of our client expectations<br><br>
+            -We alaways introduce mordern fabrication techniques to improve functionality, aesthetic, and efficiency<br><br>
+        </p>
+       </div>
+
+       <div>
+        <a href="#" class="btn">Book Now</a>
+       </div>
+     </section>
+
+    <!-------------------Footer Section--------------------->
+    <footer class="footer">
+        <div class="attribution">
+           <P> Design with <i class="bx bx-heart"></i> by IBAY</P>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class=" bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+
+    <!------------------JS For Toogle Menu-------------------->
+   <script>
+        var navMenu=document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right="0";
+        }
+
+         function closeMenu() {
+            navMenu.style.right="-200px";
+        }
+        
+    </script>
+</body>
+</html>

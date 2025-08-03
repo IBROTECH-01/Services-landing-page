@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Portfilio</title>
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+     <!---------------------Header-------------------->
+    <header class="header" id="header">
+        <a href="#"><img src="./Images/Emblem.jpg" alt="logo"></a>
+        <div class="navmenu" id="navMenu">
+            <i class="bx bx-x" onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class="bx bx-menu" onclick="openMenu()"></i> 
+     </header>
+     <!----------Sub Header section----------->
+     <section class="sub-header" id="sub-header">
+         <h1> My <span  class="fabricator">Services</span></h1>
+     </section>
+
+     <!---------------------Service Section--------------------------->
+      <section class="services" id="services">
+        <div class="text-title">
+            <h2>What we <span class="fabricator">do ?</span></h2>
+        </div>
+        <div class="services-content">
+        <div class="box">
+            <div class="icons">
+                <i class="bx bx-door-open"></i>
+            </div>
+            <h3>Aluminum Door Fabrication & Installation</h3>
+            <p>We specialize in the design, fabrication, and professional installation of high-quality aluminum doors for residential, commercial, and industrial spaces. Our doors are built for durability, strength, and modern aesthetics, using premium-grade aluminum and expert craftsmanship. Whether you need sliding, hinged,folding, or custom-designed aluminum doors, we ensure a perfect fit, smooth operation, and a neat finish. From measurement to final installation, we deliver reliable and long-lasting solutions that enhance both security and style.</p>
+            <a href="#" class="btn"> Start a project</a>
+            </div>
+
+             <div class="box">
+            <div class="icons">
+                <i class="bx bx-border-all"></i>
+            </div>
+            <h3>Aluminum Window Fabrication & Installation</h3>
+            <p>Our aluminum window fabrication and installation service offers sleek, durable, and energy-efficient window solutions tailored to your needs. We craft high-quality aluminum windows in various styles, including sliding, casement, and fixed designs. With precision engineering and a commitment to quality, our windows provide excellent ventilation, natural lighting, and long-lasting performance. From site measurement to final installation, we ensure a clean, secure, and professional finish that adds beauty and value to any building.</p>
+
+            <a href="#" class="btn"> Start a project</a>
+            </div>
+
+            <div class="box">
+            <div class="icons">
+                <i class="bx bx-wrench"></i>
+            </div>
+            <h3>Aluminum Maintenance & Repair</h3>
+            <p>We offer reliable aluminum repair and maintenance services to keep your doors, windows, railings, and other aluminum fittings in top condition. Whether it’s fixing damaged frames, replacing worn-out parts, or realigning sliding systems, our expert team handles it with precision and care. Regular maintenance ensures smooth operation, extends the lifespan of your installations, and preserves their appearance. Trust us for prompt, professional service that restores functionality and keeps your space looking its best.</p>
+
+            <a href="#" class="btn"> Start a project</a>
+             </div>
+        </div>
+      </section>
+
+           <section class="others" id="oth">
+        <div class="sub-text-title">
+            <h2>Other<span  class="fabricator"> Services</span></h2>
+        </div>
+        <div class="others-img">
+             <img src="./Images/training.jpg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+       <div class="others-text">
+        <h3><span class="fabricator">Aluminium Fabrication </span> Training</h3>
+        <p>
+            Our aluminum fabrication training program is designed to equip aspiring fabricators and professionals with the skills, knowledge, and hands-on experience needed to succeed in the industry. Whether you're just starting or looking to improve your expertise, our training covers a wide range of essential techniques from cutting and assembling aluminum frames to installing doors, windows, railings, and partitions. <br><br>
+            Led by experienced instructors, our sessions combine theory with practical workshops, ensuring that every trainee learns the best practices, safety standards, and use of modern tools and materials.<br><br>
+            We are committed to building a skilled workforce by offering quality training that supports career development and boosts confidence on the job.
+
+<br><br>
+        </p>
+       </div>
+
+       <div>
+        <a href="#" class="btn">Enroll Now</a>
+       </div>
+     </section>
+
+
+    <!-------------------Footer Section--------------------->
+    <footer class="footer">
+        <div class="attribution">
+           <P> Design with <i class="bx bx-heart"></i> by Ibrahim</P>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class=" bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+
+    <!------------------JS For Toogle Menu-------------------->
+    <script>
+        var navMenu=document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right="0";
+        }
+
+         function closeMenu() {
+            navMenu.style.right="-200px";
+        }
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Portfilio</title>
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+     <!---------------------Header-------------------->
+    <header class="header" id="header">
+        <a href="#"><img src="./Images/Emblem.jpg" alt="logo"></a>
+        <div class="navmenu" id="navMenu">
+            <i class="bx bx-x" onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class="bx bx-menu" onclick="openMenu()"></i> 
+     </header>
+
+     <!----------Sub Header section----------->
+     <section class="sub-header" id="sub-header">
+         <h1><span class="fabricator">Recent </span>Projects</h1>
+     </section>
+
+              <!------------------------Portfolio Section------------------->
+      <section class="portfolio" id="portfolio">
+        <div class="sub-text-title">
+            <h2> Doors & Installation<span class="fabricator">Projects </span></h2>
+        </div>
+            <div class="portfolio-content">
+                <div class="row">
+                    <img src="./Images/recent work 1.jpg" alt="">
+                    <div class="cover">
+                        <h5>Folding Glass Door </h5>
+                        <p>It combines modern design with spacesaving. They open wide, connect indoor and outdoor, and are perfect for stylish, or work areas.
+                        </p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <img src="./Images/recent work 4.jpg" alt="">
+                    <div class="cover">
+                        <h5>Sliding Door </h5>
+                        <p>Stylish and space-saving, they offer smooth operation, durability, and modern appeal ideal for both residential and commercial spaces.
+                        </p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+      <section class="portfolio" id="portfolio">
+        <div class="text-title">
+            <h2> windows & Installation <span class="fabricator">Projects </span></h2>
+        </div>
+
+            <div class="portfolio-content">
+                <div class="row">
+                    <img src="./Images/recent work 2.jpg" alt="">
+                    <div class="cover">
+                        <h5>Sliding Windows</h5>
+                        <p>Smooth, space-saving, and they are perfect for style, ventilation, and easy operation.
+                        </p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <img src="./Images/casement window.jpg" alt="">
+                    <div class="cover">
+                        <h5>casement windows</h5>
+                        <p>Strong, sleek, and easy to open—our casement windows offer great airflow, durability, and a modern finish for any space. 
+                        </p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+      <section class="portfolio" id="portfolio">
+        <div class="text-title">
+            <h2><span class="fabricator">Partitions & </span>Maintenance</h2>
+        </div>
+
+            <div class="portfolio-content">
+
+                     <div class="row">
+                    <img src="./Images/partition maintenance.jpg" alt="">
+                    <div class="cover">
+                        <h5>Maintenance& Repair </h5>
+                        <p> We are quick and reliable to keep your aluminum fittings in top shape.</p>
+                      <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <img src="./Images/recent work 3.jpg" alt="">
+                    <div class="cover">
+                        <h5>Partition </h5>
+                        <p>Modern, durable, and stylish for offices and commercial spaces—perfect for creating organized, private areas with a sleek look.
+                        </p>
+                        <a href="#"><i class="bx bx-link-external"></i></a>
+                    </div>
+                </div>
+            </div>
+      </section>
+
+    <!-------------------Footer Section--------------------->
+    <footer class="footer">
+        <div class="attribution">
+           <P> Design with <i class="bx bx-heart"></i> by IBAY</P>
+        </div>
+        <div class="move-up">
+            <a href="#home"><i class=" bx bx-up-arrow-alt"></i></a>
+        </div>
+    </footer>
+
+    <!------------------JS For Toogle Menu-------------------->
+    <script>
+        var navMenu=document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right="0";
+        }
+
+         function closeMenu() {
+            navMenu.style.right="-200px";
+        }
+        
+    </script>
+</body>
+</html>
